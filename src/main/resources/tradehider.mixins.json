@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.tradehider.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["MerchantScreenMixin", "TradeButtonMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
