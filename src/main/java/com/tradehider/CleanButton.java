@@ -28,7 +28,7 @@ public class CleanButton extends AbstractButton {
     public void playDownSound(SoundManager sounds) {
         float pitch = getMessage().getString().equals("+") ? 1.6f : 1.1f;
         sounds.play(SimpleSoundInstance.forUI(SoundEvents.AMETHYST_BLOCK_CHIME, pitch, 1.0f));
-        sounds.play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, pitch + 0.4f, 0.2f));
+       sounds.play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK.value(), pitch + 0.4f, 0.2f));
     }
 
     @Override
